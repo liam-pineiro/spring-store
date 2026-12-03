@@ -6,5 +6,5 @@ headers:
   Authorization: Bearer {{accessToken}}
 body:
   type: json
-  content: "{\r\n    \"productId\": 2\r\n}"
+  content: "{\r\n    \"productId\": 1\r\n}"
 order: 2000
