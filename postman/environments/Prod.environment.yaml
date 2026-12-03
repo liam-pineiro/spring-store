@@ -1,5 +1,0 @@
-name: Prod
-values:
-  - key: baseUrl
-    value: ''
-color: 0
