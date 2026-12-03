@@ -28,10 +28,11 @@ A robust, scalable RESTful API for an e-commerce platform built with **Spring Bo
 - **Mapping & Utilities:** MapStruct 1.7.0.Beta2, Lombok 1.18.34, `spring-dotenv` 4.0.0
 - **Documentation:** SpringDoc OpenAPI UI 2.7.0
 - **Build Tool:** Maven (via Maven Wrapper)
+- **Deployment:** Railway (Cloud hosting, managed MySQL, automated CI/CD)
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Prerequisites
 - **Java 17** or higher
@@ -58,6 +59,19 @@ Start the Spring Boot server using the included Maven Wrapper:
 - macOS/Linux: `./mvnw spring-boot:run`
 - Windows: `mvnw.cmd spring-boot:run`
 The API will start at http://localhost:8080
+
+---
+
+## Deployment
+
+This project is configured for cloud deployment and was previously deployed and verified in production on **Railway** using a managed MySQL instance. *(Note: The live demo instance is currently spun down as the free trial period ended, so please follow the local setup steps above to run and test the API).*
+
+### Deploying to Railway
+If you would like to deploy your own instance on Railway:
+1. Fork this repository and create a new project in Railway from your GitHub repo.
+2. Provision a **MySQL** database service within the same Railway project.
+3. Configure the required environment variables (referencing `.env.example` for database credentials, `JWT_SECRET`, and `STRIPE_SECRET_KEY`).
+4. Railway will automatically build the project using Maven and run Flyway database migrations on startup.
 
 ---
 
